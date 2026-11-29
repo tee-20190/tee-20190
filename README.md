@@ -9,11 +9,15 @@ Based in New Jersey, open to relocating.
 
 ## LiDAR archaeology (since September 2026)
 
-- **Confirmed new sites.** Qualified heritage professionals confirmed 4 site locations in Lower Saxony, Germany, as
-  previously unknown archaeology. One is a barrow field. These are desk assessments; nothing has been excavated.
-- **Record additions.** 16 additions to heritage records and inventories in England, France and Germany. These
-  overlap with the 4 above; a record addition is not the same as a discovery. One English county Historic Environment
-  Record names me as the source for three mounds first noted on LiDAR.
+- **Confirmed new sites.** Qualified heritage professionals confirmed 10 site locations in Lower Saxony, Germany, as
+  previously unknown to them: four barrow locations (including one barrow field) confirmed in October–November, plus six
+  earthwork, enclosure and trench locations entered into the Schaumburger Landschaft office GIS on 24 November. These
+  are desk assessments; nothing has been excavated. One further site in Lingen was visited in the field by the city
+  archaeologist as a strongly barrow-like mound with monument listing promised (a Second World War alternative remains
+  open).
+- **Record additions.** 25 additions to heritage records, inventories and official office GIS in England, France and
+  Germany. These overlap with the 10 above; a record addition is not the same as a confirmed archaeological discovery.
+  English county Historic Environment Records name me as the source for records first noted on LiDAR.
 - **Sealed Dutch test against the public baseline.** I adapted the public ADAF barrow detector (Kostovska et al. 2025,
   [doi:10.5281/zenodo.15848663](https://doi.org/10.5281/zenodo.15848663)). On 1,641 km² of Dutch terrain, at the same
   review workload, my adapted model found 623 of 932 registered barrows and ADAF found 516: +11.5 points
@@ -31,7 +35,7 @@ Based in New Jersey, open to relocating.
 ## Public outputs
 
 - Project film: [GROUND TRUTH](https://youtu.be/NYOOq7Ewek4) (2:00). Rendering code was written by AI agents under my
-  direction; figures are as of 2 November 2026 (record additions have since risen from 13 to 16)
+  direction; figures are as of 2 November 2026 (record additions have since risen from 13 to 25)
 - Preprint, Nov 2026 (not peer reviewed): [doi:10.5281/zenodo.23874293](https://doi.org/10.5281/zenodo.23874293)
 - Preprint, Oct 2026 (not peer reviewed): [doi:10.5281/zenodo.23352619](https://doi.org/10.5281/zenodo.23352619)
 - Model weights, CC BY-SA 4.0: [doi:10.5281/zenodo.23862470](https://doi.org/10.5281/zenodo.23862470)
