@@ -1,59 +1,61 @@
 # Thomas Shanahan
 
-I build automated LiDAR archaeology: detectors that find burial mounds and other earthworks in airborne terrain
-data, evaluated against fixed, pre-set rules. I work by directing AI coding agents. Claude Code writes
-and runs the code; Codex reviews and checks it; I set the questions, the rules and what counts as evidence. The code
-in my repositories is written by agents under my direction.
+I direct AI agents on research problems where the answer can be checked. So far that means finding archaeological sites
+in airborne laser scans, and computer-assisted proofs in combinatorics. I set the questions and decide what counts as
+evidence. The agents write the code, and in the maths work they also produced the proofs.
 
-Based in New Jersey, open to relocating.
+New Jersey, open to relocating · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603)
+
+## Ramsey theory (December 2026)
+
+Three preprints with exact-arithmetic certificates. They are unrefereed, no mathematician has checked the proofs line by
+line yet, and none is formalized. Each repository has a `verify_all.py` that rechecks the finite computations.
+Independent checks are very welcome.
+
+- **[Multicolor diagonal Ramsey bounds](https://github.com/tee-20190/multicolor-diagonal-ramsey-bounds)**
+  ([DOI](https://doi.org/10.5281/zenodo.25576159)): R(k,k,k) < 19.19^k for all sufficiently large k, plus bounds for
+  four and five colors. The classical bound is 27^k, and the lowest earlier report I found is 19.96^k, also unrefereed.
+- **[Lower bounds for Ramsey multiplicity](https://github.com/tee-20190/ramsey-multiplicity-lower-bounds)**
+  ([DOI](https://doi.org/10.5281/zenodo.25575626)): improves the constant in Conlon's 2012 bound from 2.18058 to
+  2.146355, with new bounds for cliques on 7 to 10 vertices.
+- **[Upper bounds for Ramsey multiplicity](https://github.com/tee-20190/ramsey-multiplicity-upper-bounds)**
+  ([DOI](https://doi.org/10.5281/zenodo.25575628)): new bounds for cliques on 8 to 16 vertices, and strict local
+  optimality of the known construction for 7.
 
 ## LiDAR archaeology (since September 2026)
 
-- **Confirmed new sites.** Qualified heritage professionals confirmed 10 site locations in Lower Saxony, Germany, as
-  previously unknown to them: four barrow locations (including one barrow field) confirmed in October–November, plus six
-  earthwork, enclosure and trench locations entered into the Schaumburger Landschaft office GIS on 24 November. These
-  are desk assessments; nothing has been excavated. One further site in Lingen was visited in the field by the city
-  archaeologist as a strongly barrow-like mound with monument listing promised (a Second World War alternative remains
-  open).
-- **Record additions.** 25 additions to heritage records, inventories and official office GIS in England, France and
-  Germany. These overlap with the 10 above; a record addition is not the same as a confirmed archaeological discovery.
-  English county Historic Environment Records name me as the source for records first noted on LiDAR.
-- **Sealed Dutch test against the public baseline.** I adapted the public ADAF barrow detector (Kostovska et al. 2025,
-  [doi:10.5281/zenodo.15848663](https://doi.org/10.5281/zenodo.15848663)). On 1,641 km² of Dutch terrain, at the same
-  review workload, my adapted model found 623 of 932 registered barrows and ADAF found 516: +11.5 points
-  (simultaneous 95 % interval +7.4 to +15.5). The protocol was frozen before the test data were fetched, scored once
-  and recounted independently. This measures recall of registered monuments, not discovery precision.
-- **Denmark.** On 171 unseen areas, a later two-checkpoint adapted system (S_D + PROX) found 84.2 % of 5,273 protected barrows, against 72.2 % for
-  plain ADAF. Again, recall of known sites.
-- **Where it fails.** A temporal holdout showed the detector is nearly blind to one survey campaign's overploughed
-  mounds as seen on the Danish elevation model (1 of 242, ADAF 17 of 242). On mounds described as clear on the relief
-  map its observed recovery was similar to ADAF's (22 vs 20 of 68). My first summary of this test was too broad because a parser defect let in
-  some records; the corrected account is the one above.
-- **Work in progress.** Maya, hollow-way and field-dike detectors are development-grade. The Maya results were judged
-  by AI model readers, not by archaeologists.
+I adapt a public detector to find burial mounds and other earthworks in terrain data, and test it against rules fixed in
+advance.
 
-## Public outputs
+- **New sites.** Heritage professionals in Lower Saxony, Germany, confirmed 10 locations as previously unknown to them:
+  four barrow locations and six earthwork, enclosure or trench locations. These are desk assessments; nothing has been
+  excavated.
+- **Heritage records.** 25 additions to records, inventories and office GIS in England, France and Germany. They overlap
+  with the 10 above, and a record addition is not a confirmed discovery.
+- **Sealed Dutch test.** On 1,641 km², at the same review workload, my adapted model found 623 of 932 registered barrows
+  and the public [ADAF detector](https://doi.org/10.5281/zenodo.15848663) found 516 (+11.5 points, simultaneous 95 %
+  interval +7.4 to +15.5). This measures recall of known monuments, not discovery precision.
+- **Danish test.** On 171 unseen areas, a later two-checkpoint system found 84.2 % of 5,273 protected barrows, against
+  72.2 % for ADAF. Again, recall of known sites.
+- **Where it fails.** It is nearly blind to one Danish survey campaign's overploughed mounds (1 of 242; ADAF found 17).
+  On mounds described as clear on the relief map, the two were similar (22 and 20 of 68). My first summary of this test
+  was too broad because of a parser defect; this is the corrected account.
 
-- Project film: [GROUND TRUTH](https://youtu.be/NYOOq7Ewek4) (2:00). Rendering code was written by AI agents under my
-  direction; figures are as of 2 November 2026 (record additions have since risen from 13 to 25)
-- Preprint, Nov 2026 (not peer reviewed): [doi:10.5281/zenodo.23874293](https://doi.org/10.5281/zenodo.23874293)
-- Preprint, Oct 2026 (not peer reviewed): [doi:10.5281/zenodo.23352619](https://doi.org/10.5281/zenodo.23352619)
-- Model weights, CC BY-SA 4.0: [doi:10.5281/zenodo.23862470](https://doi.org/10.5281/zenodo.23862470)
-- Code and frozen protocols, Apache-2.0: [tee-20190/ndsbarrow-adapt](https://github.com/tee-20190/ndsbarrow-adapt)
-- Two-minute check, no install: [aggregate-results verification demo](https://github.com/tee-20190/ndsbarrow-adapt/tree/main/demo)
-  recomputes the Dutch and Danish headline numbers from released files (it does not run detection)
+**See it:** [two-minute film](https://youtu.be/NYOOq7Ewek4) (figures as of 2 November) ·
+[code and frozen protocols](https://github.com/tee-20190/ndsbarrow-adapt) ·
+[two-minute check of the headline numbers](https://github.com/tee-20190/ndsbarrow-adapt/tree/main/demo) ·
+[model weights](https://doi.org/10.5281/zenodo.23862470) · preprints, not peer reviewed:
+[November](https://doi.org/10.5281/zenodo.23874293), [October](https://doi.org/10.5281/zenodo.23352619)
 
 ## How I work with agents
 
-- Fix the question, the data, the comparison and the pass/fail rule before running anything, and record them with
-  file hashes.
-- Keep test terrain sealed until the protocol is frozen; report failures and corrections next to the wins.
-- Have a second agent or an independent script recount every number that matters.
-- Ask the people who hold the records, and count only their confirmations as confirmations.
+- **Archaeology:** fix the question, data and pass/fail rule before running anything, keep test terrain sealed until
+  then, and count only the record holders' confirmations as confirmations.
+- **Maths:** decide the finite inequalities in exact arithmetic, and have separate AI sessions try to refute the proofs.
+- **Both:** report failures and corrections next to the wins.
 
 ## Other work
 
-AI-agent work and self-employment since February 2026: research and data projects for small businesses, including
-compliance lead lists built from public records and an acquisition-research package with a ranked target list and a
-scenario-tested financial model, and candidate-outreach lists for a recruiting agency. Head freshman baseball coach at
-a public high school in New Jersey.
+AI-agent research and data projects for small businesses since February 2026, including lead lists built from public
+records and an acquisition-research package with a financial model. Head freshman baseball coach at a public high school
+in New Jersey.
