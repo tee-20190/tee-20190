@@ -24,20 +24,22 @@ Independent checks are very welcome.
 
 ## LiDAR archaeology (since September 2026)
 
-I adapt a public detector to find burial mounds and other earthworks in terrain data, and test it against rules fixed in
-advance.
+I look for burial mounds and other earthworks in terrain data, using an adapted public detector and, more recently,
+historical maps. The detector is tested against rules fixed in advance. Counts updated 23 December 2026.
 
-- **New sites.** Heritage professionals in Lower Saxony, Germany, confirmed 10 locations as previously unknown to them:
-  four barrow locations and six earthwork, enclosure or trench locations. These are desk assessments; nothing has been
-  excavated.
-- **Heritage records.** 25 additions to records, inventories and office GIS in England, France and Germany. They overlap
-  with the 10 above, and a record addition is not a confirmed discovery.
+- **New sites.** Heritage professionals confirmed 14 locations as new to them or missing from their records. Twelve are in
+  Lower Saxony, Germany: four barrow locations, six earthwork, enclosure or trench locations, and the sites of two
+  vanished farm buildings. Two are in Norfolk, England, recorded as possible Bronze Age round barrows. These are desk
+  assessments; nothing has been excavated.
+- **Heritage records.** 32 additions to records, inventories and office GIS in England, France, Germany and Norway.
+  Eleven of the 14 above are among them. Some are marked as tentative, and a record addition is not a confirmed
+  discovery.
 - **Sealed Dutch test.** On 1,641 km², at the same review workload, my adapted model found 623 of 932 registered barrows
   and the public [ADAF detector](https://doi.org/10.5281/zenodo.15848663) found 516 (+11.5 points, simultaneous 95 %
   interval +7.4 to +15.5). This measures recall of known monuments, not discovery precision.
 - **Danish test.** On 171 unseen areas, a later two-checkpoint system found 84.2 % of 5,273 protected barrows, against
   72.2 % for ADAF. Again, recall of known sites.
-- **Where it fails.** It is nearly blind to one Danish survey campaign's overploughed mounds (1 of 242; ADAF found 17).
+- **Where it fails.** The detector is nearly blind to one Danish survey campaign's overploughed mounds (1 of 242; ADAF found 17).
   On mounds described as clear on the relief map, the two were similar (22 and 20 of 68). My first summary of this test
   was too broad because of a parser defect; this is the corrected account.
 
