@@ -1,8 +1,6 @@
 # Thomas Shanahan
 
-I direct AI agents on research problems where the answer can be checked. So far that means finding archaeological sites
-in airborne laser scans, and computer-assisted proofs in combinatorics. I set the questions and decide what counts as
-evidence. The agents write the code, and in the maths work they also produced the proofs.
+applied research
 
 New Jersey, open to relocating · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603)
 
@@ -77,11 +75,7 @@ historical maps. The detector is tested against rules fixed in advance. Counts u
 [model weights](https://doi.org/10.5281/zenodo.23862470) · preprints, not peer reviewed:
 [November](https://doi.org/10.5281/zenodo.23874293), [October](https://doi.org/10.5281/zenodo.23352619)
 
-## How I work with agents
 
-- **Archaeology:** fix the question, data and pass/fail rule before running anything, keep test terrain sealed until
-  then, and count only the record holders' confirmations as confirmations.
-- **Maths:** decide the finite inequalities in exact arithmetic, and have separate AI sessions try to refute the proofs.
 - **Both:** report failures and corrections next to the wins.
 
 ## Other work
