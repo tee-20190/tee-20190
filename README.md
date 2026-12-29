@@ -6,6 +6,28 @@ evidence. The agents write the code, and in the maths work they also produced th
 
 New Jersey, open to relocating · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603)
 
+## Hypergraph colouring and graph densities (December 2026)
+
+Six AI-assisted preprints. They are unrefereed and await independent human review. The first is formalized in Lean 4. The
+others come with finite checks in their repositories, which do not cover the analytic proofs.
+
+- **[Binary DP-colouring](https://github.com/tee-20190/binary-dp-coloring-gap)**: answers the two remaining parts of Problem 1.19 of Bernshteyn and
+  Kostochka. For even k, the minimum number of edges in a k-uniform hypergraph that is not 2-DP-colourable exceeds 2^(k−1) by at
+  least a positive constant times k^(1/3), so the excess is unbounded. The minimum is 10 at k = 4. The Lean proofs use only
+  the standard axioms. The cube-root rate builds on the published [teorth/pfr](https://github.com/teorth/pfr) formalization.
+- **[Colourings with sparse intersections](https://github.com/tee-20190/b-simple-hypergraph-coloring)**: counts valid assignments when edges share few
+  vertices, and gains a factor log m over the earlier published degree bounds. It builds on an unrefereed manuscript of
+  Lidia López Sanz, which already had a gain of this order for two colours, including when edges share at most one vertex.
+- **[Bounded literal intersections](https://github.com/tee-20190/bounded-literal-hypergraph-degree)**: a similar bound when constraints share few
+  variable–value pairs.
+- **[Fractional and multicolour Property B](https://github.com/tee-20190/multicolor-fractional-property-b)**: removes the logarithmic loss from the
+  earlier bounds for each fixed number of colours from three upward. It adapts a two-colour argument of OpenAI Codex and
+  Cinna Davis.
+- **[Strong commonness on subdivisions](https://github.com/tee-20190/unpadded-common-non-sidorenko)**: for each fixed number of colours, long subdivisions of K₄ that pass the
+  multicolour density inequality with that many colours but fail Sidorenko's inequality. The failure uses an unrefereed theorem of Li and Xu.
+- **[Three-colour Ramsey multiplicity](https://github.com/tee-20190/three-color-ramsey-multiplicity)**: at least a fraction 8.28^(−t²) of t-sets is
+  monochromatic, for all sufficiently large t.
+
 ## Ramsey theory (December 2026)
 
 Three preprints with exact-arithmetic certificates. They are unrefereed, no mathematician has checked the proofs line by
