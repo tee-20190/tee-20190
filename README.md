@@ -1,4 +1,4 @@
-# Thomas John Shanahan
+# Thomas J. Shanahan
 
 **Applied AI research and engineering**
 
