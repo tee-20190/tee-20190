@@ -107,8 +107,7 @@ computations.
 
 ## Other work
 
-- **Vesuvius Challenge:** within a week of starting, a pipeline that recovered all five published letter groups on Herculaneum
-  scroll PHerc. 846B from the raw scan, as a test against a known answer. No prize won and no new text claimed.
+- **Vesuvius Challenge:** Built a raw-CT-to-reading pipeline, recovering the five published letter groups on PHerc. 846B in a known-answer test within a week. In a later end-to-end test, project-grown surfaces on PHerc0846B, read by stock reader-v3, carried all 13 awarded letter groups. Trained a 15.8M-parameter 3D ResUNet for ink detection; on one unseen PHerc0139 window, its AP was 0.6765, with performance varying across windows. No prize or new text claimed.
 - **Mineral exploration:** checked 13 million drill-sample positions in Western Australia's public database and found 43,207
   pairs of neighboring samples recorded farther apart than the drill could have traveled.
 - **Lake George, New York:** cut two-week lake-level forecast error by 11.6% against the best simple model, across 7,582
