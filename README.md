@@ -4,120 +4,116 @@
 
 New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603) · [Papers](https://hexagonmath.org/search?q=Thomas+Shanahan) · [Film](https://youtu.be/NYOOq7Ewek4)
 
-I hunt for what the world has lost, missed or given up on: burial mounds hidden under forests, Roman scrolls burnt to charcoal, and order buried inside chaos. I have been building with AI since late 2024. Lost earthworks I flagged have entered official records in four countries and Fields Medalist Terence Tao has merged my mathematics.
+I have been building with AI since late 2024. My work covers archaeology, mathematics, drones, freshwater science and software for small businesses. Earthworks I found in public laser scans are now in official records in four countries, and Fields Medalist Terence Tao has merged four of my contributions to a public catalog of mathematical constants.
 
 ## Projects
 
 | Project | What it is | Type |
 |---|---|---|
-| **[LiDAR Archaeology ML](#lidar-archaeology-ml)** | 50+ lost earthworks, and 32 of my sites now on official records and maps | Machine learning |
-| **[Ramsey Theory and Lean 4 Proofs](#ramsey-theory-and-lean-4-proofs)** | Four contributions merged by Fields Medalist Terence Tao, nine papers | Mathematics |
-| **[Vesuvius Challenge ML](#vesuvius-challenge-ml)** | Reading Roman scrolls too burnt to ever open | Machine learning |
-| **[Mineral Exploration](#mineral-exploration)** | Exposing the impossible in the records miners drill by | Research |
-| **[Lake George](#lake-george)** | A legendary lake, 46 years of data and a wet lab on the shore | Research |
-| **[Archaeology Drone](#archaeology-drone)** | Built to go where survey planes never linger | Hardware |
-| **[Short Films](#short-films)** | Laser scans turned into cinema, with original scores | Film |
-| **[BackflowLeads](#backflowleads)** | Buried city violations, dragged into daylight | Business |
-| **[HVAC, Plumbing and Fire Protection](#hvac-plumbing-and-fire-protection)** | Finding the big jobs hiding in New York's violations | Client work |
-| **[Insurance Commission Checker](#insurance-commission-checker)** | When a paycheck quietly shrinks, this tool goes looking | Client work |
-| **[Recruiting Research](#recruiting-research)** | 294 profiles in, 91 ranked candidates out | Client work |
-| **[Agent Infrastructure](#agent-infrastructure)** | Rival AIs, one task list, and a guard that held | Workflow |
-| **[MLB Strikeout Model](#mlb-strikeout-model)** | Seeing the ten-strikeout night that averages hide | Forecasting |
-| **[Neon Village](#neon-village)** | A finished Unreal Engine 5 game, built solo | Game |
-| **[Diamond Dugout](#diamond-dugout)** | The coaching app that worked a full baseball season | App |
+| **[LiDAR Archaeology ML](#lidar-archaeology-ml)** | Finding unrecorded earthworks in laser scans of Europe | Machine learning |
+| **[LiDAR Survey Drone](#lidar-survey-drone)** | A 6.3 kg quadcopter built to map the ground under forest | Hardware |
+| **[Lake George](#lake-george)** | A field lab on the water and 46 years of lake data | Research |
+| **[Ramsey Theory and Lean 4 Proofs](#ramsey-theory-and-lean-4-proofs)** | Four contributions merged by Terence Tao, nine preprints | Mathematics |
+| **[Vesuvius Challenge ML](#vesuvius-challenge-ml)** | Reading charred Roman scrolls without opening them | Machine learning |
+| **[Mineral Exploration](#mineral-exploration)** | Catching errors in the drill records geologists rely on | Research |
+| **[Short Films](#short-films)** | Real laser scans, relit, animated and scored | Film |
+| **[BackflowLeads](#backflowleads)** | Turning city violation records into contractor leads | Business |
+| **[HVAC, Plumbing and Fire Protection](#hvac-plumbing-and-fire-protection)** | Leads, prospect lists and a company acquisition study | Client work |
+| **[Insurance Commission Checker](#insurance-commission-checker)** | Finding missing or reduced commission payments | Client work |
+| **[Recruiting Research](#recruiting-research)** | A candidate search system, trackers and a CRM prototype | Client work |
+| **[Agent Infrastructure](#agent-infrastructure)** | Shared tasks and hard limits for AI coding agents | Workflow |
+| **[MLB Strikeout Model](#mlb-strikeout-model)** | Forecasting how many batters a pitcher will strike out | Forecasting |
+| **[Neon Village](#neon-village)** | A finished idle game in Unreal Engine 5 | Game |
+| **[Diamond Dugout](#diamond-dugout)** | A coaching app used through a full high school season | App |
 
 ---
 
 ## LiDAR Archaeology ML
 
-- Europe's maps were missing pieces of the past, and **more than 50 earthworks I flagged** came back as unknown, unrecorded or misrecorded, with 32 of my sites now in official records and maps across four countries.
-- A mound in Lower Saxony was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound), and today that forgotten bump in the landscape carries **its own official site number**.
-- District archaeologist [Dr. Daniel Lau](https://www.schaumburgerlandschaft.de/archaeologie/mitarbeitende/) has agreed to a joint pilot across his office's entire territory, **2,177 square kilometers of Germany**, and nine of my models have already scanned every bit of it.
+- Identified **more than 50 unknown, unrecorded or misrecorded earthworks** in public laser scans, 32 of them now in official records and maps in England, Germany, France and Norway.
+- Found a burial mound in Lower Saxony that was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound) and now has its own official site number.
+- Set up a joint pilot with district archaeologist [Dr. Daniel Lau](https://www.schaumburgerlandschaft.de/archaeologie/mitarbeitende/) covering his office's entire area, **2,177 square kilometers of Germany**, which nine of my models have already scanned.
 
-## Ramsey Theory and Lean 4 Proofs
+## LiDAR Survey Drone
 
-- Fields Medalist **Terence Tao merged four of my contributions** into [a public catalog of mathematical constants](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged), and five other people have since built on them or pushed them further.
-- Picture a crowd of any colossal size: my [K9 bound](https://teorth.github.io/optimizationproblems/constants/89g.html) on how many groups of nine must be all friends or all strangers is about **two quadrillion times stronger** than the classical one from 1935.
-- Bernshteyn and Kostochka left two parts of a problem open, so I [answered both](https://hexagonmath.org/2612.10804v1) and locked the main results inside **8,000 lines of machine-checked proof** that [three separate checkers](https://github.com/tee-20190/binary-dp-coloring-gap-lean/blob/main/comparator.log) accepted.
-
-## Vesuvius Challenge ML
-
-- Vesuvius cooked this library into charcoal, yet my pipeline went from raw CT scan to readable ink and recovered **all five letter groups** [another researcher had published](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up) from one sealed scroll.
-- Across 20.8 million pixels of burnt papyrus, an ordinary home CPU matched the [published ink map](https://github.com/brkzak/Pherc0846B_submission) at [**0.999985 correlation**](https://github.com/tee-20190/vesuvius-lab/blob/main/research/FINDINGS.md#before-the-ledger-21-to-29-november), a hair's breadth from perfect.
-- Six overlapping pieces of scroll surface, one deliberately warped and a decoy planted among them, snapped back together in 97 seconds while my solver **refused to take the bait**.
-
-## Mineral Exploration
-
-- Buried in 13 million drill-sample positions from [Western Australia's public records](https://www.wa.gov.au/service/natural-resources/mineral-resources/access-company-mineral-drillhole-and-surface-geochemistry-database), I unearthed **43,207 physically impossible pairs**, recorded farther apart than the drill could have traveled.
-- Much of the chaos came from compass readings sent the long way around the dial, and with that fingerprint in hand my method called **1,718 of 1,726 impossible pairs** in reports it was never developed on.
-- Twenty-two mines, eight regions, one sealed test: my 3D model forecast how rich the rock was with lower error than simple kriging, a standard method, at **21 of the 22**.
+- The first prototype is **95% built and almost ready for flight over terrain**: a 950 mm carbon-fiber quadcopter, 6.3 kg with its battery, sized for 30-minute flights about 20 meters above the treetops.
+- It is designed to fly two crossing grids with a 1,535 nm dual-return laser scanner, so the same patch of soil is seen from opposite sides through different gaps in the leaves, with a modeled height precision of about **2 centimeters**.
+- I built the engineering model and the point-cloud software in Python, and the design works out to **10.8 hectares mapped per day under 95% canopy** on three batteries.
 
 ## Lake George
 
-- **Lake George is losing its legendary clarity**: I dug through 46 years of [public water chemistry](https://search.dataone.org/view/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fedi%2F2503%2F1) plus the clarity record, and the spring view into the deep has shrunk at all eight long-term stations.
-- My model ranked the lake's saltiest streams sight unseen, hit a **0.868 rank correlation** at 15 stream mouths it had never encountered, and had researchers at RPI's Darrin Fresh Water Institute asking to see the list.
-- On the shore of Warner Bay stands **a working wet lab I built myself**, with three benches hunting road salt, plankton and E. coli while a logger on the dock tracks the water temperature.
+- Built a small wet lab on Warner Bay that covers **conductivity, plankton microscopy and dock temperature**, with the meter calibrated before every outing.
+- Went through 46 years of [public water chemistry](https://search.dataone.org/view/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fedi%2F2503%2F1) and the clarity record, and found that spring clarity has dropped at **all eight long-term stations**.
+- Ranked 177 stream basins by expected saltiness and matched the real order at 15 stream mouths the model had never seen, with a **rank correlation of 0.868**.
 
-## Archaeology Drone
+## Ramsey Theory and Lean 4 Proofs
 
-- The machine that will chase down my models' most tantalizing targets is real, and the first prototype stands **95% ready for flight**.
-- Survey planes fly high and move on, so I built a drone designed to **drop in low and stare**, scanning suspicious ground from several angles to see what dense forest hides.
-- A promising site can wait months for a letter back, and this aircraft has one mission: put **a detailed 3D view in an archaeologist's hands the same day**, close enough to walk to.
+- Fields Medalist **Terence Tao merged four of my contributions** into [a public catalog of mathematical constants](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged), and five other people have since built on or improved them.
+- Hold the best lower bounds listed there for [K8](https://teorth.github.io/optimizationproblems/constants/89e.html) and [K9](https://teorth.github.io/optimizationproblems/constants/89g.html) Ramsey multiplicity as of December 30, with the K9 bound about **two quadrillion times** the classical one from 1935.
+- [Answered the two open parts](https://hexagonmath.org/2612.10804v1) of a problem posed by Bernshteyn and Kostochka and proved the main results in about **8,000 lines of Lean 4**, accepted by [three separate proof checkers](https://github.com/tee-20190/binary-dp-coloring-gap-lean/blob/main/comparator.log).
+
+## Vesuvius Challenge ML
+
+- Built a pipeline from raw CT scan to readable ink that recovered **all five letter groups** [another researcher had published](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up) for one scroll.
+- Matched the [published ink map](https://github.com/brkzak/Pherc0846B_submission) at [**0.999985 correlation**](https://github.com/tee-20190/vesuvius-lab/blob/main/research/FINDINGS.md#before-the-ledger-21-to-29-november) over 20.8 million pixels on a home CPU.
+- Reassembled a scroll surface from six overlapping pieces in 97 seconds, rejecting a planted decoy and keeping **99.6% of the usable surface**.
+
+## Mineral Exploration
+
+- Recalculated **13 million drill-sample positions** from [Western Australia's public records](https://www.wa.gov.au/service/natural-resources/mineral-resources/access-company-mineral-drillhole-and-surface-geochemistry-database) and found 43,207 pairs recorded farther apart than the drill could have traveled.
+- Traced much of it to how compass bearings were being interpolated, then predicted **1,718 of 1,726 impossible pairs** in new reports with four false alarms in about a million.
+- Built a 3D Gaussian process for forecasting ore grades that had lower error than simple kriging at **21 of 22 mines** in a sealed test.
 
 ## Short Films
 
-- No camera crew could shoot this: **five short films made from real laser scans**, relit, animated and scored, called [Ground Truth](https://youtu.be/NYOOq7Ewek4), Low Sun, Returns, A House Made of Light and The Other Map.
-- In Returns, a forest is painted into existence point by point, then **the entire forest lifts off the earth** to reveal the burial mounds lying underneath, with hardly a word spoken.
-- A few letters beside a black mark on an 1899 map open the door to **a shepherd's cottage that vanished**, and [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315) tells its story in ninety seconds.
+- Made **five short films from real laser scans**, each with an original score: [Ground Truth](https://youtu.be/NYOOq7Ewek4), Low Sun, Returns, [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315) and The Other Map.
+- Returns paints a forest in point by point, then lifts it away to show the burial mounds underneath.
+- Also cut six explainers, including [a one-minute tour of the search](https://x.com/Tee201_/status/2113063323390427225) and a LiDAR demo for mining.
 
 ## BackflowLeads
 
-- The first release of the company I founded alone exposed gas-inspection violations at **27,185 Queens buildings**, each one matched to tax records and traceable to its city source.
-- Some records never touch the internet, so I wrote to the offices guarding them, and just two jurisdictions released **more than 77,000 device records** between them.
-- Who opens the vault, who charges admission and who slams the door: I put **12 jurisdictions on the record** in a published index of how each one handles its backflow data.
+- Founded and built a company that turned scattered city violation records into lists contractors can act on, starting with **27,185 Queens buildings** matched to tax records.
+- Requested backflow records that cities do not post online, and two jurisdictions released **more than 77,000 device records** between them.
+- Published an index of what **12 jurisdictions** release, charge for or refuse.
 
 ## HVAC, Plumbing and Fire Protection
 
-- All five boroughs, 682 raw city records and one ruthless filter produced **232 open sprinkler and standpipe leads**, the kind of violations that open the door to much bigger jobs.
-- I ranked 38 Queens buildings by likely job size, tracked down a manager or contact for 34 of them, and the contractor's verdict was a single word: **"amazing."**
-- Before a buyer could bet on a plumbing company, I combed through 249 firms, dragged one deal through **1,620 financing scenarios** and hauled 117 open risks into the light.
+- Turned 682 raw city records into **232 open sprinkler and standpipe leads** across all five boroughs of New York.
+- Ranked 38 Queens buildings by likely job size and found a manager or contact for 34 of them, which the contractor called **"amazing."**
+- Built a database of 249 plumbing firms for a buyer, ranked 26 targets and ran one deal through **1,620 financing scenarios**.
 
 ## Insurance Commission Checker
 
-- Commissions can vanish without a sound, so I built the AI tool that hunts them down, and its first live run on a producer's computer surfaced **93 items to check**.
-- Fed 58,524 rows of a brokerage's real records, an early version tore through them in about seven seconds and matched the commission report's own total **to the cent**.
-- To try to fool my own companion checker, I hid 104 errors inside 96 made-up carrier statements, and it **caught every single one** without raising a false alarm.
+- Built an AI tool that reads monthly commission reports and lists payments that stopped, shrank or were never credited, with **93 items to check** on its first live run.
+- An early version read **58,524 rows** of the brokerage's real records in about seven seconds and matched the report's own total to the cent.
+- A companion checker for insurance carrier statements caught **all 104 planted errors** in test data with no false alarms.
 
 ## Recruiting Research
 
-- Recruiters pay for giant databases, but my search system used free tools to cut 294 public profiles down to **91 ranked candidates** across three manufacturing searches.
-- Nobody on this list gets a form letter: I handed the recruiter **91 different messages for 91 different people**, each one beside a fit ranking, possible concerns and a profile link.
-- Hiding in a pay proposal was a commission figure that contradicted its own earnings table, and **I caught it** while turning the whole thing into an 11-slide deck.
+- Built a candidate search system that took **294 public profiles down to 91 ranked candidates** across three manufacturing searches, using free search tools.
+- Delivered three Excel trackers with a fit ranking, possible concerns, a profile link and **a separate message for every candidate**.
+- Prototyped a recruiting CRM loaded with all 294 profiles, which passed **14 automated tests and 17 browser checks**.
 
 ## Agent Infrastructure
 
-- I hammered the guard protecting my files with **1.12 million generated test calls**, and it never crashed and never allowed anything an earlier version had blocked.
-- Claude Code and Codex come from competing companies, yet my server makes them **work from one shared task list**, stamps every finding with its author and throws out mismatched identities.
-- A mountain of 428,466 log events became a day-by-day history, and then I set a second AI loose to **cross-examine 7,989 written claims** against the evidence they cited.
+- Built a TypeScript MCP server that gives Claude Code and Codex **one shared task list** and stamps every finding with the agent that submitted it.
+- Built a guard that keeps agents out of protected files and ran it through **1.12 million generated test calls** without a crash.
+- Turned 428,466 log events from nine sources into a day-by-day project history, with a second model checking **7,989 written claims** against it.
 
 ## MLB Strikeout Model
 
-- Two pitchers both average six strikeouts, yet one is nearly twice as likely to explode for ten, and my model shows how workload alone drives the odds **from 9.4% to 17.7%**.
-- Put on trial against **4,859 real starts from 2025**, using only what was known before each game, an early version cut probability error by 7.4% against the league average.
-- Hot streaks and slumps have nowhere to hide from an engine that juggles **up to 64 versions of when a pitcher's form changed** and trusts the ones that keep predicting him well.
+- Models a start in two parts, how many batters a pitcher will face and how often he strikes one out, using **empirical Bayes rates and a beta-binomial**.
+- Shows why workload matters: with the same six-strikeout average, uneven outings raise the chance of ten from **9.4% to 17.7%**.
+- An early version cut probability error by **7.4%** against the league average on 4,859 starts from the 2025 season.
 
 ## Neon Village
 
-- Plenty of people dream about making a game, and I **finished one in Unreal Engine 5**, entirely solo.
-- Neon Village hands you a ruined street, lets you raise it from the dead and automate its machinery, then dares you to **wipe out everything you earned** and climb again.
-- After burial mounds, burnt scrolls and Ramsey numbers came my most serious work: a game where the numbers climb forever until they become **gloriously unreasonable**.
+- A finished idle game, designed and built solo in **Unreal Engine 5**.
+- Players restore a ruined street, automate its machinery, then reset and climb again.
+- Built between April and September 2026 alongside the research and client work.
 
 ## Diamond Dugout
 
-- This app earned its place in a real dugout, where I used it as head freshman coach to plan practices and manage lineups **for an entire high school season**.
-- Young arms are easy to ruin and hard to repair, so Diamond Dugout has **pitch-count limits built in** to protect the kids on the mound.
-- Ballfields are terrible places to depend on a signal, so the first real product I ever built works offline and stepped up to the plate with **245 automated tests** behind it.
-
----
-
-Every link is a receipt. For anything else on this page, ask me.
+- A Next.js coaching app for **practice plans, pitch counts and lineups**, which I used all season as a head freshman baseball coach.
+- Has pitch-count limits built in to protect young arms.
+- Works offline at the field and launched with **245 automated tests**.
