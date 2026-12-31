@@ -4,7 +4,7 @@
 
 New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603) · [Papers](https://hexagonmath.org/search?q=Thomas+Shanahan) · [Film](https://youtu.be/NYOOq7Ewek4)
 
-I hunt for what the world has lost, missed or given up on: burial mounds hidden under forests, Roman scrolls burnt to charcoal, and order buried inside chaos. Before March 2026 I had never written a line of code. Since then, lost earthworks I flagged have entered official records in four countries and Fields Medalist Terence Tao has merged my mathematics.
+I hunt for what the world has lost, missed or given up on: burial mounds hidden under forests, Roman scrolls burnt to charcoal, and order buried inside chaos. I have been building with AI since late 2024. Lost earthworks I flagged have entered official records in four countries and Fields Medalist Terence Tao has merged my mathematics.
 
 ## Projects
 
