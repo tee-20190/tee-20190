@@ -55,6 +55,8 @@ Two short films made from the scans: [Ground Truth](https://youtu.be/NYOOq7Ewek4
 
 ## Vesuvius Challenge ML
 
+When Mount Vesuvius erupted in 79 AD, it buried a Roman library and burned its scrolls to charcoal, which is also why they survived. They crumble if opened, so they are CT scanned, unrolled on a computer and read by models that spot traces of ink for scholars to translate.
+
 - Built a pipeline from raw CT scan to readable ink that recovered **all five letter groups** [another researcher had published](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up) for one scroll.
 - Matched the [published ink map](https://github.com/brkzak/Pherc0846B_submission) at [**0.999985 correlation**](https://github.com/tee-20190/vesuvius-lab/blob/main/research/FINDINGS.md#before-the-ledger-21-to-29-november) over 20.8 million pixels on a home CPU.
 - Reassembled a scroll surface from six overlapping pieces in 97 seconds, rejecting a planted decoy and keeping **99.6% of the usable surface**.
