@@ -115,7 +115,7 @@ computations.
   held-out forecasts covering 21 years.
 - **Financial services:** Built offline-first statement reconciliation with human exception review, a bitemporal ledger and companion portals, plus a bilingual voice-agent prototype tested with synthetic data.
 - **Contractor and recruiting projects:** Built public-data prospecting and diligence workbooks, recruiting sourcing workflows, a Git-backed talent graph and a browser-tested CRM slice.
-- **Neon Village:** Built an Unreal Engine 5 idle-simulation prototype.
+- **Neon Village:** Built an idle-simulation prototype.
 - **MCP task ledger:** Built a TypeScript MCP task ledger with identity and provenance checks; 1.12 million simulated guard tests produced zero bypasses in that test.
 - **Pitcher strikeout and closing-line engine:** Used pitch-tracking data, SQLite and multi-book lines; tested across 4,859 starts per season and retired after a 208-row forward ledger and closing-line tests showed no long-term durable edge.
 - **Coaching app:** Built an offline-ready Next.js coaching app in 48 hours with 245 tests; it was used all season.
