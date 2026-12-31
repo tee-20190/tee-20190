@@ -114,7 +114,7 @@ computations.
   pairs of neighboring samples recorded farther apart than the drill could have traveled.
 - **Lake George, New York:** cut two-week lake-level forecast error by 11.6% against the best simple model, across 7,582
   held-out forecasts covering 21 years.
-- **Small-business data tools:** [BackflowLeads.com](https://backflowleads.com), prospecting lists built from public records,
-  and payment reconciliation.
+- **Financial services:** Built offline-first statement reconciliation with human exception review, a bitemporal ledger and companion portals, plus a bilingual voice-agent prototype tested with synthetic data.
+- **Contractor and recruiting projects:** Built public-data prospecting and diligence workbooks, recruiting sourcing workflows, a Git-backed talent graph and a browser-tested CRM slice.
 
 Head freshman baseball coach at a public high school in New Jersey.
