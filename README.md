@@ -11,12 +11,11 @@ I have been building with AI since late 2024. My work covers archaeology, mathem
 | Project | What it is | Type |
 |---|---|---|
 | **[LiDAR Archaeology ML](#lidar-archaeology-ml)** | Finding unrecorded earthworks in laser scans of Europe | Machine learning |
-| **[LiDAR Survey Drone](#lidar-survey-drone)** | A 6.3 kg quadcopter built to map the ground under forest | Hardware |
-| **[Lake George](#lake-george)** | A field lab on the water and 46 years of lake data | Research |
+| **[LiDAR Survey Drone](#lidar-survey-drone)** | A 6.4 kg quadcopter built to map the ground under forest | Hardware |
 | **[Ramsey Theory and Lean 4 Proofs](#ramsey-theory-and-lean-4-proofs)** | Four contributions merged by Terence Tao, nine preprints | Mathematics |
+| **[Lake George](#lake-george)** | A field lab on the water and 46 years of lake data | Research |
 | **[Vesuvius Challenge ML](#vesuvius-challenge-ml)** | Reading charred Roman scrolls without opening them | Machine learning |
 | **[Mineral Exploration](#mineral-exploration)** | Catching errors in the drill records geologists rely on | Research |
-| **[Short Films](#short-films)** | Real laser scans, relit, animated and scored | Film |
 | **[BackflowLeads](#backflowleads)** | Turning city violation records into contractor leads | Business |
 | **[HVAC, Plumbing and Fire Protection](#hvac-plumbing-and-fire-protection)** | Leads, prospect lists and a company acquisition study | Client work |
 | **[Insurance Commission Checker](#insurance-commission-checker)** | Finding missing or reduced commission payments | Client work |
@@ -34,23 +33,25 @@ I have been building with AI since late 2024. My work covers archaeology, mathem
 - Found a burial mound in Lower Saxony that was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound) and now has its own official site number.
 - Set up a joint pilot with district archaeologist [Dr. Daniel Lau](https://www.schaumburgerlandschaft.de/archaeologie/mitarbeitende/) covering his office's entire area, **2,177 square kilometers of Germany**, which nine of my models have already scanned.
 
+Two short films made from the scans: [Ground Truth](https://youtu.be/NYOOq7Ewek4) and [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315).
+
 ## LiDAR Survey Drone
 
-- The first prototype is **95% built and almost ready for flight over terrain**: a 950 mm carbon-fiber quadcopter, 6.3 kg with its battery, sized for 30-minute flights about 20 meters above the treetops.
-- It is designed to fly two crossing grids with a 1,535 nm dual-return laser scanner, so the same patch of soil is seen from opposite sides through different gaps in the leaves, with a modeled height precision of about **2 centimeters**.
-- I built the engineering model and the point-cloud software in Python, and the design works out to **10.8 hectares mapped per day under 95% canopy** on three batteries.
-
-## Lake George
-
-- Built a small wet lab on Warner Bay that covers **conductivity, plankton microscopy and dock temperature**, with the meter calibrated before every outing.
-- Went through 46 years of [public water chemistry](https://search.dataone.org/view/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fedi%2F2503%2F1) and the clarity record, and found that spring clarity has dropped at **all eight long-term stations**.
-- Ranked 177 stream basins by expected saltiness and matched the real order at 15 stream mouths the model had never seen, with a **rank correlation of 0.868**.
+- The first prototype is **95% built and almost ready for flight over terrain**: a 950 mm carbon-fiber quadcopter, 6.4 kg with its battery, sized for 29-minute flights about 20 meters above the treetops.
+- It is designed to fly two crossing grids with a 1,535 nm dual-return laser scanner, so the same patch of soil is seen from opposite sides through different gaps in the leaves, then close in on a target for up to **seven times the modeled soil hits**.
+- I built the engineering model and the point-cloud software in Python, and the design works out to **11.9 hectares mapped per day under 95% canopy** on three batteries.
 
 ## Ramsey Theory and Lean 4 Proofs
 
 - Fields Medalist **Terence Tao merged four of my contributions** into [a public catalog of mathematical constants](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged), and five other people have since built on or improved them.
 - Hold the best lower bounds listed there for [K8](https://teorth.github.io/optimizationproblems/constants/89e.html) and [K9](https://teorth.github.io/optimizationproblems/constants/89g.html) Ramsey multiplicity as of December 30, with the K9 bound about **two quadrillion times** the classical one from 1935.
 - [Answered the two open parts](https://hexagonmath.org/2612.10804v1) of a problem posed by Bernshteyn and Kostochka and proved the main results in about **8,000 lines of Lean 4**, accepted by [three separate proof checkers](https://github.com/tee-20190/binary-dp-coloring-gap-lean/blob/main/comparator.log).
+
+## Lake George
+
+- Built a small wet lab on Warner Bay that covers **conductivity, plankton microscopy and dock temperature**, with the meter calibrated before every outing.
+- Went through 46 years of [public water chemistry](https://search.dataone.org/view/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fedi%2F2503%2F1) and the clarity record, and found that spring clarity has dropped at **all eight long-term stations**.
+- Ranked 177 stream basins by expected saltiness and matched the real order at 15 stream mouths the model had never seen, with a **rank correlation of 0.868**.
 
 ## Vesuvius Challenge ML
 
@@ -63,12 +64,6 @@ I have been building with AI since late 2024. My work covers archaeology, mathem
 - Recalculated **13 million drill-sample positions** from [Western Australia's public records](https://www.wa.gov.au/service/natural-resources/mineral-resources/access-company-mineral-drillhole-and-surface-geochemistry-database) and found 43,207 pairs recorded farther apart than the drill could have traveled.
 - Traced much of it to how compass bearings were being interpolated, then predicted **1,718 of 1,726 impossible pairs** in new reports with four false alarms in about a million.
 - Built a 3D Gaussian process for forecasting ore grades that had lower error than simple kriging at **21 of 22 mines** in a sealed test.
-
-## Short Films
-
-- Made **five short films from real laser scans**, each with an original score: [Ground Truth](https://youtu.be/NYOOq7Ewek4), Low Sun, Returns, [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315) and The Other Map.
-- Returns paints a forest in point by point, then lifts it away to show the burial mounds underneath.
-- Also cut six explainers, including [a one-minute tour of the search](https://x.com/Tee201_/status/2113063323390427225) and a LiDAR demo for mining.
 
 ## BackflowLeads
 
