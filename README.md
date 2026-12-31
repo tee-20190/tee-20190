@@ -51,7 +51,7 @@ Entries are starred there, which means provisional. Checked on 30 December 2026.
 | [89e](https://teorth.github.io/optimizationproblems/constants/89e.html), K₈ Ramsey multiplicity | lower bound 3.04 × 10⁻¹² | best listed |
 | [89g](https://teorth.github.io/optimizationproblems/constants/89g.html), K₉ Ramsey multiplicity | lower bound 7.75 × 10⁻¹⁷ | best listed |
 | [89f](https://teorth.github.io/optimizationproblems/constants/89f.html), three-color Ramsey multiplicity | exponent 2.11381 | improved to 2.11 by N. Tiruviluamala, building on it |
-| [17c](https://teorth.github.io/optimizationproblems/constants/17c.html), three-color Ramsey numbers | base 19.19 | improved to 19.15 by G. Du and below 18.75 by N. Lebedev, who adapt or cite it |
+| [17c](https://teorth.github.io/optimizationproblems/constants/17c.html), three-color Ramsey numbers | base 19.19 | improved to 19.15 by G. Du and below 18.75 by N. Lebedev; Du adapts my framework, and Lebedev cites my 19.19 result |
 | [89d](https://teorth.github.io/optimizationproblems/constants/89d.html), K₇ Ramsey multiplicity | lower bound 2.25 × 10⁻⁸ | improved by A. Benenson |
 
 My upper bounds for K₈ and K₉ are also listed and have since been improved by others.
