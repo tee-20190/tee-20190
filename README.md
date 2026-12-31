@@ -30,8 +30,8 @@ I have been building with AI since late 2024. My work covers Archaeology ML, GIS
 ## LiDAR Archaeology ML
 
 - Identified **more than 50 unknown, unrecorded or misrecorded earthworks** in public laser scans, 32 of them now in official records and maps in England, Germany, France and Norway.
-- Found a burial mound in Lower Saxony that was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound) and now has its own official site number.
-- Set up a joint pilot with district archaeologist [Dr. Daniel Lau](https://www.schaumburgerlandschaft.de/archaeologie/mitarbeitende/) covering his office's entire area, **2,177 square kilometers of Germany**, which nine of my models have already scanned.
+- In one particular case, I found a burial mound in Lower Saxony that was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound) and now has its own official site number.
+- 2 extensive research collaborations currently in progress with expert archaeologists and a Univeristy. (Germany, Croatia)
 
 Two short films made from the scans: [Ground Truth](https://youtu.be/NYOOq7Ewek4) and [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315).
 
