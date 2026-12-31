@@ -4,8 +4,7 @@ Applied AI research
 
 New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603)
 
-- **LiDAR archaeology:** heritage offices in four countries have confirmed that more than 40 places I reported were missing
-  from their records or mapped in the wrong spot, and have added 32 of them so far.
+- **LiDAR archaeology:** 50+ confirmed unrecorded or unknown archaeological earthworks discovered and verified by archaeologists (multiple field visits). Worked with about 30 heritage offices across nine countries and three continents.
 - **Mathematics:** nine preprints, a Lean 4 proof, and four pull requests merged by Terence Tao into
   [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged).
 - **Also working on:** the Vesuvius Challenge, checks of mineral-drilling data, and Lake George water science.
