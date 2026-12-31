@@ -4,7 +4,7 @@
 
 New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603) · [Papers](https://hexagonmath.org/search?q=Thomas+Shanahan) · [Film](https://youtu.be/NYOOq7Ewek4)
 
-I have been building with AI since late 2024. My work covers archaeology, mathematics, drones, freshwater science and software for small businesses. Earthworks I found in public laser scans are now in official records in four countries, and Fields Medalist Terence Tao has merged four of my contributions to a public catalog of mathematical constants.
+I have been building with AI since late 2024. My work covers Archaeology ML, GIS, Terrain Mapping, LiDAR/Satellite/Laser Sensing, Mineral Exploration, Drones, Freshwater Science (Lake Ecology) and AI Automations/Workflows for local businesses. Unknown earthworks I found in public laser scans are now in official records in four countries (50+ sites), and Fields Medalist Terence Tao has merged four of my contributions to a public catalog of mathematical constants (optimizationproblems).
 
 ## Projects
 
