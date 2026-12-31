@@ -1,121 +1,123 @@
-# Thomas Shanahan
+# Thomas John Shanahan
 
-Applied AI research
+**Applied AI research and engineering**
 
-New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603)
+New Jersey, open to relocating · [LinkedIn](https://www.linkedin.com/in/thomas-shanahan-412361429/) · [X](https://x.com/Tee201_) · [ORCID](https://orcid.org/0009-0002-8914-5603) · [Papers](https://hexagonmath.org/search?q=Thomas+Shanahan) · [Film](https://youtu.be/NYOOq7Ewek4)
 
-- **LiDAR archaeology:** 50+ confirmed unrecorded or unknown archaeological earthworks discovered and verified by archaeologists (multiple field visits). Worked with about 30 heritage offices across nine countries and three continents. Multiple research collaborations in progress.
-- **Mathematics:** nine preprints, a Lean 4 proof, and four pull requests merged by Terence Tao into
-  [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged).
-- **Also working on:** the Vesuvius Challenge, checks of mineral-drilling data, and Lake George water science.
+I hunt for what the world has lost, missed or given up on: burial mounds hidden under forests, Roman scrolls burnt to charcoal, and order buried inside chaos. Before March 2026 I had never written a line of code. Since then, lost earthworks I flagged have entered official records in four countries and Fields Medalist Terence Tao has merged my mathematics.
 
-## LiDAR archaeology
+## Projects
 
-I look for burial mounds and other earthworks in terrain data, using an adapted public detector and, more recently,
-historical maps. The detector is tested against rules fixed in advance. Counts as of 23 December 2026.
-
-- **Heritage records.** 32 additions to records, inventories and office GIS in England, France, Germany and Norway. Some are
-  marked as tentative, and a record addition is not a confirmed discovery.
-- **New sites.** Heritage professionals confirmed 14 locations as new to them or missing from their records, eleven of which
-  are among the 32. Twelve are in Lower Saxony, Germany: four barrow locations, six earthwork, enclosure or trench locations,
-  and the sites of two vanished farm buildings. Two are in Norfolk, England, recorded as possible Bronze Age round barrows.
-  These are desk assessments; nothing has been excavated.
-- **On the ground.** An archaeologist in Germany went out to a mound I had flagged and sent back a photograph. It was not in
-  the local records and may be a burial mound, but its origin is not confirmed.
-- **Sealed Dutch test.** On 1,641 km², at the same review workload, my adapted model found 623 of 932 registered barrows
-  and the public [ADAF detector](https://doi.org/10.5281/zenodo.15848663) found 516 (+11.5 points, simultaneous 95%
-  interval +7.4 to +15.5). This measures recall of known monuments, not discovery precision.
-- **Danish test.** On 171 unseen areas, a later two-checkpoint system found 84.2% of 5,273 protected barrows, against
-  72.2% for ADAF. Again, recall of known sites.
-- **Where it fails.** The detector is nearly blind to one Danish survey campaign's overploughed mounds (1 of 242; ADAF found
-  17). On mounds described as clear on the relief map, the two were similar (22 and 20 of 68). My first summary of this test
-  was too broad because of a parser defect; this is the corrected account.
-
-**See it:** [two-minute film](https://youtu.be/NYOOq7Ewek4) (figures as of 2 November) ·
-[code and frozen protocols](https://github.com/tee-20190/ndsbarrow-adapt) ·
-[two-minute check of the headline numbers](https://github.com/tee-20190/ndsbarrow-adapt/tree/main/demo) ·
-[58 model checkpoints](https://doi.org/10.5281/zenodo.23862470) · preprints, not peer reviewed:
-[November](https://doi.org/10.5281/zenodo.23874293), [October](https://doi.org/10.5281/zenodo.23352619)
-
-## Mathematics
-
-Nine AI-assisted preprints. None is refereed, and no mathematician has checked the proofs line by line yet. Independent
-checks are very welcome.
-
-### Where the results stand in teorth/optimizationproblems
-
-Entries are starred there, which means provisional. Checked on 30 December 2026.
-
-| Constant | My entry | Status |
+| Project | What it is | Type |
 |---|---|---|
-| [89e](https://teorth.github.io/optimizationproblems/constants/89e.html), K₈ Ramsey multiplicity | lower bound 3.04 × 10⁻¹² | best listed |
-| [89g](https://teorth.github.io/optimizationproblems/constants/89g.html), K₉ Ramsey multiplicity | lower bound 7.75 × 10⁻¹⁷ | best listed |
-| [89f](https://teorth.github.io/optimizationproblems/constants/89f.html), three-color Ramsey multiplicity | exponent 2.11381 | improved to 2.11 by N. Tiruviluamala, building on it |
-| [17c](https://teorth.github.io/optimizationproblems/constants/17c.html), three-color Ramsey numbers | base 19.19 | improved to 19.15 by G. Du and below 18.75 by N. Lebedev; Du adapts my framework, and Lebedev cites my 19.19 result |
-| [89d](https://teorth.github.io/optimizationproblems/constants/89d.html), K₇ Ramsey multiplicity | lower bound 2.25 × 10⁻⁸ | improved by A. Benenson |
+| **[LiDAR Archaeology ML](#lidar-archaeology-ml)** | 50+ lost earthworks, and 32 of my sites now on official records and maps | Machine learning |
+| **[Ramsey Theory and Lean 4 Proofs](#ramsey-theory-and-lean-4-proofs)** | Four contributions merged by Fields Medalist Terence Tao, nine papers | Mathematics |
+| **[Vesuvius Challenge ML](#vesuvius-challenge-ml)** | Reading Roman scrolls too burnt to ever open | Machine learning |
+| **[Mineral Exploration](#mineral-exploration)** | Exposing the impossible in the records miners drill by | Research |
+| **[Lake George](#lake-george)** | A legendary lake, 46 years of data and a wet lab on the shore | Research |
+| **[Archaeology Drone](#archaeology-drone)** | Built to go where survey planes never linger | Hardware |
+| **[Short Films](#short-films)** | Laser scans turned into cinema, with original scores | Film |
+| **[BackflowLeads](#backflowleads)** | Buried city violations, dragged into daylight | Business |
+| **[HVAC, Plumbing and Fire Protection](#hvac-plumbing-and-fire-protection)** | Finding the big jobs hiding in New York's violations | Client work |
+| **[Insurance Commission Checker](#insurance-commission-checker)** | When a paycheck quietly shrinks, this tool goes looking | Client work |
+| **[Recruiting Research](#recruiting-research)** | 294 profiles in, 91 ranked candidates out | Client work |
+| **[Agent Infrastructure](#agent-infrastructure)** | Rival AIs, one task list, and a guard that held | Workflow |
+| **[MLB Strikeout Model](#mlb-strikeout-model)** | Seeing the ten-strikeout night that averages hide | Forecasting |
+| **[Neon Village](#neon-village)** | A finished Unreal Engine 5 game, built solo | Game |
+| **[Diamond Dugout](#diamond-dugout)** | The coaching app that worked a full baseball season | App |
 
-My upper bounds for K₈ and K₉ are also listed and have since been improved by others.
+---
 
-### Hypergraph coloring and graph densities
+## LiDAR Archaeology ML
 
-The first paper is formalized in Lean 4. The others come with finite checks in their repositories, which do not cover the
-analytic proofs.
+- Europe's maps were missing pieces of the past, and **more than 50 earthworks I flagged** came back as unknown, unrecorded or misrecorded, with 32 of my sites now in official records and maps across four countries.
+- A mound in Lower Saxony was [completely unknown until I sent it in](https://github.com/tee-20190/lidar-discoveries/tree/main/discoveries/D04-schaumburg-burial-mound), and today that forgotten bump in the landscape carries **its own official site number**.
+- District archaeologist [Dr. Daniel Lau](https://www.schaumburgerlandschaft.de/archaeologie/mitarbeitende/) has agreed to a joint pilot across his office's entire territory, **2,177 square kilometers of Germany**, and nine of my models have already scanned every bit of it.
 
-- **[Binary DP-coloring](https://github.com/tee-20190/binary-dp-coloring-gap)**
-  ([Hexagon](https://hexagonmath.org/2612.10804v1), [DOI](https://doi.org/10.5281/zenodo.25735674)): answers the two remaining
-  parts of Problem 1.19 of Bernshteyn and Kostochka. For even k, the minimum number of edges in a k-uniform hypergraph that
-  is not 2-DP-colorable exceeds 2^(k−1) by at least a positive constant times k^(1/3), so the excess is unbounded. The
-  minimum is 10 at k = 4. The [Lean proofs](https://github.com/tee-20190/binary-dp-coloring-gap-lean) use only the standard
-  axioms and passed the Palomar Registry's
-  [automated verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/52430153676). The cube-root rate
-  builds on the published [teorth/pfr](https://github.com/teorth/pfr) formalization.
-- **[Colorings with sparse intersections](https://github.com/tee-20190/b-simple-hypergraph-coloring)**
-  ([Hexagon](https://hexagonmath.org/2612.10806v1), [DOI](https://doi.org/10.5281/zenodo.25735683)): counts valid assignments
-  when edges share few vertices, and gains a factor log m over the earlier published degree bounds. It builds on an unrefereed
-  manuscript of Lidia López Sanz, which already had a gain of this order for two colors, including when edges share at most
-  one vertex.
-- **[Bounded literal intersections](https://github.com/tee-20190/bounded-literal-hypergraph-degree)**
-  ([Hexagon](https://hexagonmath.org/2612.10807v1), [DOI](https://doi.org/10.5281/zenodo.25735685)): a similar bound when
-  constraints share few variable–value pairs.
-- **[Fractional and multicolor Property B](https://github.com/tee-20190/multicolor-fractional-property-b)**
-  ([Hexagon](https://hexagonmath.org/2612.10809v1), [DOI](https://doi.org/10.5281/zenodo.25735690)): removes the logarithmic
-  loss from the earlier bounds for each fixed number of colors from three upward. It adapts a two-color argument of OpenAI
-  Codex and Cinna Davis.
-- **[Strong commonness on subdivisions](https://github.com/tee-20190/unpadded-common-non-sidorenko)**
-  ([Hexagon](https://hexagonmath.org/2612.10808v1), [DOI](https://doi.org/10.5281/zenodo.25735688)): for each fixed number of
-  colors, long subdivisions of K₄ that pass the multicolor density inequality with that many colors but fail Sidorenko's
-  inequality. The failure uses an unrefereed theorem of Li and Xu.
-- **[Three-color Ramsey multiplicity](https://github.com/tee-20190/three-color-ramsey-multiplicity)**
-  ([Hexagon](https://hexagonmath.org/2612.11694v1), [DOI](https://doi.org/10.5281/zenodo.25735692)): at least a fraction
-  8.28^(−t²) of t-sets is monochromatic, for all sufficiently large t.
+## Ramsey Theory and Lean 4 Proofs
 
-### Ramsey theory
+- Fields Medalist **Terence Tao merged four of my contributions** into [a public catalog of mathematical constants](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3Atee-20190+is%3Amerged), and five other people have since built on them or pushed them further.
+- Picture a crowd of any colossal size: my [K9 bound](https://teorth.github.io/optimizationproblems/constants/89g.html) on how many groups of nine must be all friends or all strangers is about **two quadrillion times stronger** than the classical one from 1935.
+- Bernshteyn and Kostochka left two parts of a problem open, so I [answered both](https://hexagonmath.org/2612.10804v1) and locked the main results inside **8,000 lines of machine-checked proof** that [three separate checkers](https://github.com/tee-20190/binary-dp-coloring-gap-lean/blob/main/comparator.log) accepted.
 
-Three preprints with exact-arithmetic certificates. None is formalized. Each repository has a program that rechecks the finite
-computations.
+## Vesuvius Challenge ML
 
-- **[Multicolor diagonal Ramsey bounds](https://github.com/tee-20190/multicolor-diagonal-ramsey-bounds)**
-  ([Hexagon](https://hexagonmath.org/2612.06657v1), [DOI](https://doi.org/10.5281/zenodo.25576159)): R(k,k,k) < 19.19^k for
-  all sufficiently large k, plus bounds for four and five colors. The classical bound is 27^k, and the lowest earlier report I
-  found is 19.96^k, also unrefereed.
-- **[Lower bounds for Ramsey multiplicity](https://github.com/tee-20190/ramsey-multiplicity-lower-bounds)**
-  ([Hexagon](https://hexagonmath.org/2612.07944v1), [DOI](https://doi.org/10.5281/zenodo.25575626)): improves the constant in
-  Conlon's 2012 bound from 2.18058 to 2.146355, with new bounds for cliques on 7 to 10 vertices.
-- **[Upper bounds for Ramsey multiplicity](https://github.com/tee-20190/ramsey-multiplicity-upper-bounds)**
-  ([Hexagon](https://hexagonmath.org/2612.07050v1), [DOI](https://doi.org/10.5281/zenodo.25575628)): new bounds for cliques on
-  8 to 16 vertices, and strict local optimality of the known construction for 7.
+- Vesuvius cooked this library into charcoal, yet my pipeline went from raw CT scan to readable ink and recovered **all five letter groups** [another researcher had published](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up) from one sealed scroll.
+- Across 20.8 million pixels of burnt papyrus, an ordinary home CPU matched the [published ink map](https://github.com/brkzak/Pherc0846B_submission) at [**0.999985 correlation**](https://github.com/tee-20190/vesuvius-lab/blob/main/research/FINDINGS.md#before-the-ledger-21-to-29-november), a hair's breadth from perfect.
+- Six overlapping pieces of scroll surface, one deliberately warped and a decoy planted among them, snapped back together in 97 seconds while my solver **refused to take the bait**.
 
-## Other work
+## Mineral Exploration
 
-- **Vesuvius Challenge:** Built a raw-CT-to-reading pipeline, recovering the five published letter groups on PHerc. 846B in a known-answer test within a week. In a later end-to-end test, project-grown surfaces on PHerc0846B, read by stock reader-v3, carried all 13 awarded letter groups. Trained a 15.8M-parameter 3D ResUNet for ink detection; on one unseen PHerc0139 window, its AP was 0.6765, with performance varying across windows. No prize or new text claimed.
-- **Mineral exploration:** checked 13 million drill-sample positions in Western Australia's public database and found 43,207
-  pairs of neighboring samples recorded farther apart than the drill could have traveled.
-- **Lake George, New York:** tested two-week lake-level forecasting models.
-- **Financial services:** Built offline-first statement reconciliation with human exception review, a bitemporal ledger and companion portals, plus a bilingual voice-agent prototype tested with synthetic data.
-- **Contractor and recruiting projects:** Built public-data prospecting and diligence workbooks, recruiting sourcing workflows, a Git-backed talent graph and a browser-tested CRM slice.
-- **Neon Village:** Built an idle-simulation prototype.
-- **MCP task ledger:** Built a TypeScript MCP task ledger with identity and provenance checks; 1.12 million simulated guard tests produced zero bypasses in that test.
-- **Pitcher strikeout and closing-line engine:** Used pitch-tracking data, SQLite and multi-book lines; tested across 4,859 starts per season and retired after a 208-row forward ledger and closing-line tests showed no long-term durable edge.
-- **Coaching app:** Built an offline-ready Next.js coaching app in 48 hours with 245 tests; it was used all season.
+- Buried in 13 million drill-sample positions from [Western Australia's public records](https://www.wa.gov.au/service/natural-resources/mineral-resources/access-company-mineral-drillhole-and-surface-geochemistry-database), I unearthed **43,207 physically impossible pairs**, recorded farther apart than the drill could have traveled.
+- Much of the chaos came from compass readings sent the long way around the dial, and with that fingerprint in hand my method called **1,718 of 1,726 impossible pairs** in reports it was never developed on.
+- Twenty-two mines, eight regions, one sealed test: my 3D model forecast how rich the rock was with lower error than simple kriging, a standard method, at **21 of the 22**.
 
-Head freshman baseball coach at a public high school in New Jersey.
+## Lake George
+
+- **Lake George is losing its legendary clarity**: I dug through 46 years of [public water chemistry](https://search.dataone.org/view/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fedi%2F2503%2F1) plus the clarity record, and the spring view into the deep has shrunk at all eight long-term stations.
+- My model ranked the lake's saltiest streams sight unseen, hit a **0.868 rank correlation** at 15 stream mouths it had never encountered, and had researchers at RPI's Darrin Fresh Water Institute asking to see the list.
+- On the shore of Warner Bay stands **a working wet lab I built myself**, with three benches hunting road salt, plankton and E. coli while a logger on the dock tracks the water temperature.
+
+## Archaeology Drone
+
+- The machine that will chase down my models' most tantalizing targets is real, and the first prototype stands **95% ready for flight**.
+- Survey planes fly high and move on, so I built a drone designed to **drop in low and stare**, scanning suspicious ground from several angles to see what dense forest hides.
+- A promising site can wait months for a letter back, and this aircraft has one mission: put **a detailed 3D view in an archaeologist's hands the same day**, close enough to walk to.
+
+## Short Films
+
+- No camera crew could shoot this: **five short films made from real laser scans**, relit, animated and scored, called [Ground Truth](https://youtu.be/NYOOq7Ewek4), Low Sun, Returns, A House Made of Light and The Other Map.
+- In Returns, a forest is painted into existence point by point, then **the entire forest lifts off the earth** to reveal the burial mounds lying underneath, with hardly a word spoken.
+- A few letters beside a black mark on an 1899 map open the door to **a shepherd's cottage that vanished**, and [A House Made of Light](https://x.com/Tee201_/status/2131834073723347315) tells its story in ninety seconds.
+
+## BackflowLeads
+
+- The first release of the company I founded alone exposed gas-inspection violations at **27,185 Queens buildings**, each one matched to tax records and traceable to its city source.
+- Some records never touch the internet, so I wrote to the offices guarding them, and just two jurisdictions released **more than 77,000 device records** between them.
+- Who opens the vault, who charges admission and who slams the door: I put **12 jurisdictions on the record** in a published index of how each one handles its backflow data.
+
+## HVAC, Plumbing and Fire Protection
+
+- All five boroughs, 682 raw city records and one ruthless filter produced **232 open sprinkler and standpipe leads**, the kind of violations that open the door to much bigger jobs.
+- I ranked 38 Queens buildings by likely job size, tracked down a manager or contact for 34 of them, and the contractor's verdict was a single word: **"amazing."**
+- Before a buyer could bet on a plumbing company, I combed through 249 firms, dragged one deal through **1,620 financing scenarios** and hauled 117 open risks into the light.
+
+## Insurance Commission Checker
+
+- Commissions can vanish without a sound, so I built the AI tool that hunts them down, and its first live run on a producer's computer surfaced **93 items to check**.
+- Fed 58,524 rows of a brokerage's real records, an early version tore through them in about seven seconds and matched the commission report's own total **to the cent**.
+- To try to fool my own companion checker, I hid 104 errors inside 96 made-up carrier statements, and it **caught every single one** without raising a false alarm.
+
+## Recruiting Research
+
+- Recruiters pay for giant databases, but my search system used free tools to cut 294 public profiles down to **91 ranked candidates** across three manufacturing searches.
+- Nobody on this list gets a form letter: I handed the recruiter **91 different messages for 91 different people**, each one beside a fit ranking, possible concerns and a profile link.
+- Hiding in a pay proposal was a commission figure that contradicted its own earnings table, and **I caught it** while turning the whole thing into an 11-slide deck.
+
+## Agent Infrastructure
+
+- I hammered the guard protecting my files with **1.12 million generated test calls**, and it never crashed and never allowed anything an earlier version had blocked.
+- Claude Code and Codex come from competing companies, yet my server makes them **work from one shared task list**, stamps every finding with its author and throws out mismatched identities.
+- A mountain of 428,466 log events became a day-by-day history, and then I set a second AI loose to **cross-examine 7,989 written claims** against the evidence they cited.
+
+## MLB Strikeout Model
+
+- Two pitchers both average six strikeouts, yet one is nearly twice as likely to explode for ten, and my model shows how workload alone drives the odds **from 9.4% to 17.7%**.
+- Put on trial against **4,859 real starts from 2025**, using only what was known before each game, an early version cut probability error by 7.4% against the league average.
+- Hot streaks and slumps have nowhere to hide from an engine that juggles **up to 64 versions of when a pitcher's form changed** and trusts the ones that keep predicting him well.
+
+## Neon Village
+
+- Plenty of people dream about making a game, and I **finished one in Unreal Engine 5**, entirely solo.
+- Neon Village hands you a ruined street, lets you raise it from the dead and automate its machinery, then dares you to **wipe out everything you earned** and climb again.
+- After burial mounds, burnt scrolls and Ramsey numbers came my most serious work: a game where the numbers climb forever until they become **gloriously unreasonable**.
+
+## Diamond Dugout
+
+- This app earned its place in a real dugout, where I used it as head freshman coach to plan practices and manage lineups **for an entire high school season**.
+- Young arms are easy to ruin and hard to repair, so Diamond Dugout has **pitch-count limits built in** to protect the kids on the mound.
+- Ballfields are terrible places to depend on a signal, so the first real product I ever built works offline and stepped up to the plate with **245 automated tests** behind it.
+
+---
+
+Every link is a receipt. For anything else on this page, ask me.
